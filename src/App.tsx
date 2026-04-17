@@ -231,7 +231,7 @@ function Gallery() {
             精选拼豆图纸
           </h2>
           <p className="text-slate-400 max-w-2xl mx-auto">
-            每一张图纸都经过精心设计，预览图已做模糊处理，获取完整图纸请联系微信
+            每一张图纸都经过精心设计，预览图已做模糊处理，获取完整图纸请联系微信：FFFYSD
           </p>
         </motion.div>
 
