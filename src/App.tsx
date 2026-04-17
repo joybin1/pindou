@@ -20,10 +20,10 @@ interface Artwork {
 }
 
 const artworks: Artwork[] = [
-  { id: 1, title: "MARD 色号图纸", category: "动漫", image: "https://conversation.cdn.meoo.host/conversations/303331260800167936/image/2026-04-17/1776394690399-313_MARD-_1__-_副本.jpg?auth_key=e39fcdc6829d32b9f162a45bf75ce419628551eaa3248e8582263fc5e1c4516e", size: "72x72" },
-  { id: 2, title: "星空宇航员", category: "科幻", image: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=400&h=400&fit=crop", size: "48x48" },
-  { id: 3, title: "樱花富士山", category: "风景", image: "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=400&h=400&fit=crop", size: "40x40" },
-  { id: 4, title: "像素皮卡丘", category: "动漫", image: "https://images.unsplash.com/photo-1542779283-429940ce8336?w=400&h=400&fit=crop", size: "36x36" },
+  { id: 1, title: "MARD 色号图纸 1", category: "动漫", image: "https://conversation.cdn.meoo.host/conversations/303331260800167936/image/2026-04-17/1776394690399-313_MARD-_1__-_副本.jpg?auth_key=e39fcdc6829d32b9f162a45bf75ce419628551eaa3248e8582263fc5e1c4516e", size: "72x72" },
+  { id: 2, title: "MARD 色号图纸 2", category: "动漫", image: "https://conversation.cdn.meoo.host/conversations/303331260800167936/image/2026-04-17/1776394821612-bead-grid-38x39-keys-palette_MARD.png?auth_key=07bb7ff7ada3f8807f10a9d0fe15e54a62fb3b447beca69118192b3cf2b8ba5d", size: "38x39" },
+  { id: 3, title: "MARD 色号图纸 3", category: "动漫", image: "https://conversation.cdn.meoo.host/conversations/303331260800167936/image/2026-04-17/1776394832575-31442-keys-palette_MARD_-_副本.jpg?auth_key=e68914ac36bab27e3de9583a8da3d5b0645c55ae5ac9d96cc2eb79d01895ed5b", size: "72x72" },
+  { id: 4, title: "MARD 色号图纸 4", category: "动漫", image: "https://conversation.cdn.meoo.host/conversations/303331260800167936/image/2026-04-17/1776394822212-32144e_MARD.jpg?auth_key=85506e0faeebafa5efbfb5babf6dba649a0672124a898726c8c748c114056b02", size: "72x72" },
   { id: 5, title: "复古游戏机", category: "游戏", image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=400&fit=crop", size: "44x44" },
   { id: 6, title: "像素寿司", category: "美食", image: "https://images.unsplash.com/photo-1579871494447-9811cf80d6c3?w=400&h=400&fit=crop", size: "32x32" },
   { id: 7, title: "像素玫瑰", category: "植物", image: "https://images.unsplash.com/photo-1496062031456-07b8f162a322?w=400&h=400&fit=crop", size: "28x28" },
