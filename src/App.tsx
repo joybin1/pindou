@@ -20,7 +20,7 @@ interface Artwork {
 }
 
 const artworks: Artwork[] = [
-  { id: 1, title: "像素猫咪", category: "动物", image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&h=400&fit=crop", size: "32x32" },
+  { id: 1, title: "MARD 色号图纸", category: "动漫", image: "https://conversation.cdn.meoo.host/conversations/303331260800167936/image/2026-04-17/1776394690399-313_MARD-_1__-_副本.jpg?auth_key=e39fcdc6829d32b9f162a45bf75ce419628551eaa3248e8582263fc5e1c4516e", size: "72x72" },
   { id: 2, title: "星空宇航员", category: "科幻", image: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=400&h=400&fit=crop", size: "48x48" },
   { id: 3, title: "樱花富士山", category: "风景", image: "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=400&h=400&fit=crop", size: "40x40" },
   { id: 4, title: "像素皮卡丘", category: "动漫", image: "https://images.unsplash.com/photo-1542779283-429940ce8336?w=400&h=400&fit=crop", size: "36x36" },
