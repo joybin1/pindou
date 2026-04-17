@@ -45,6 +45,9 @@ module.exports = (env, argv) => {
     devServer: {
       port: 3266,
       allowedHosts: 'all',
+      static: {
+        directory: path.join(__dirname, 'public')
+      },
       historyApiFallback: {
         index: '/index.html',
         rewrites: [
